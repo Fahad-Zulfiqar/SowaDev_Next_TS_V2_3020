@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "incremental": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "target": "ESNext"
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "next-env.d.ts",
+    ".next/types/**/*.ts"
+, "redux/store.ts", "customHook/useApiFetch.tsx", "app/(protected)/dashboard/redux/dashboardSlice.js", "app/(protected)/stock/(routes)/product-master/_components/PMMainGrid/productmastermaingrid/PMBody.tsx", "app/(protected)/stock/(routes)/purchase/redux/Purchase.slice.ts", "app/(protected)/stock/(routes)/physical-count/_components/PhysicalCountBody.jsx", "app/(protected)/stock/(routes)/physical-count/_components/PhysicalCountForm/AssignDropDown.tsx", "components/misc/bindComponent/MainTabsGrid.jsx", "components/misc/pureComponents/custommodal/NewCustomModal.jsx", "components/misc/pureComponents/rightdrawer/RightDrawer.jsx", "components/misc/pureComponents/custommodal/CustomModal.jsx", "components/misc/pureComponents/modal/VerifyModal.jsx", "components/misc/pureComponents/modal/InputModal.jsx", "components/misc/pureComponents/textinput/TextArea.jsx", "app/(protected)/settings/(routes)/supplier/_components/vendorForm/Header/VendorLeftForm.jsx", "app/(protected)/stock/(routes)/product-master/_components/PMForm/PMKitTab/components/pmKitFormModal/PMKitFormModal.jsx"  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
